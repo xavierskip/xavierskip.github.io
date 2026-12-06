@@ -47,6 +47,9 @@ modify by xavirskip
   --strong-mark: #cdc3ae;
   --header-color: #E0E0E0;
 }
+::selection {
+  background: rgba(114,185,255,0.4);
+}
 @media (prefers-color-scheme: dark) {
   :root {
     --body-bg: #331055;
@@ -75,6 +78,10 @@ modify by xavirskip
     --h1-gradient-color: linear-gradient(to right, var(--body-bg), var(--link-color));
     --strong-mark: #987bb4;
     --header-color: #b4aaaa;
+  }
+  ::selection {
+    background: rgb(245 244 153);
+    color:#4a4a3f;
   }
 }
 body{font-size:14px;margin-left:auto;margin-right:auto;font-family: "Times New Roman","Consolas", "LXGW WenKai","Microsoft YaHei";color:var(--text-color);background-color:var(--body-bg);}
@@ -254,9 +261,6 @@ text-decoration: none;
   color: #999;
   margin: 0 auto;
   padding: 0px;
-}
-::selection {
-  background: rgba(65,131,196,0.4);
 }
 #quote{
   border-top: 1px dashed #CCC;
