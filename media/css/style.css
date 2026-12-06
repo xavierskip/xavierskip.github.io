@@ -47,7 +47,7 @@ modify by xavirskip
   --strong-mark: #cdc3ae;
   --header-color: #E0E0E0;
 }
-::selection {
+:root::selection {
   background: rgba(114,185,255,0.4);
 }
 @media (prefers-color-scheme: dark) {
@@ -79,7 +79,7 @@ modify by xavirskip
     --strong-mark: #987bb4;
     --header-color: #b4aaaa;
   }
-  ::selection {
+  :root::selection {
     background: rgb(245 244 153);
     color:#4a4a3f;
   }
